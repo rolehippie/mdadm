@@ -1,5 +1,24 @@
 # Changelog
 
+## [5.1.0](https://github.com/rolehippie/mdadm/compare/v5.0.0...v5.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([1d51021](https://github.com/rolehippie/mdadm/commit/1d51021edfdbc675c38baa98221494d07462e4f2))
+* automated release update [skip ci] ([2081e05](https://github.com/rolehippie/mdadm/commit/2081e050489f4f584cf7e5521d0f0251b88933c8))
+* automated release update [skip ci] ([778632d](https://github.com/rolehippie/mdadm/commit/778632de2ffb82a82275ff63a457fcc7eda566c3))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#111](https://github.com/rolehippie/mdadm/issues/111)) ([83b0514](https://github.com/rolehippie/mdadm/commit/83b0514de31957c42b02ca1d1550e883b06c33da))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#110](https://github.com/rolehippie/mdadm/issues/110)) ([ec713d7](https://github.com/rolehippie/mdadm/commit/ec713d793bd0fcd1ef8ffa12e1f526037d96fb0e))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#106](https://github.com/rolehippie/mdadm/issues/106)) ([69122e3](https://github.com/rolehippie/mdadm/commit/69122e3629537b77c3dccac5438a3363239fe3d4))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#107](https://github.com/rolehippie/mdadm/issues/107)) ([5e93bfb](https://github.com/rolehippie/mdadm/commit/5e93bfb285e1990f3ed682cb7ba1446ec20593ac))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#108](https://github.com/rolehippie/mdadm/issues/108)) ([98d23e2](https://github.com/rolehippie/mdadm/commit/98d23e278af9d0a3d1e5199cd81de6b5f050fa75))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#113](https://github.com/rolehippie/mdadm/issues/113)) ([5c25ad7](https://github.com/rolehippie/mdadm/commit/5c25ad723958ec3fadd51f61f94f4553aa0ceacd))
+* **mise:** update dependency prek to v0.5.11 ([#105](https://github.com/rolehippie/mdadm/issues/105)) ([e458bbc](https://github.com/rolehippie/mdadm/commit/e458bbcfc638f0c27b66acdf1e6b7196ba30ecae))
+* **mise:** update dependency prek to v0.5.12 ([#109](https://github.com/rolehippie/mdadm/issues/109)) ([4191812](https://github.com/rolehippie/mdadm/commit/4191812d808e1c59462ef31e7b0910c95de8aee6))
+* **mise:** update dependency prek to v0.6.0 ([#112](https://github.com/rolehippie/mdadm/issues/112)) ([ee817b1](https://github.com/rolehippie/mdadm/commit/ee817b1385477b049b66c471eeb13c0a8e38f947))
+* **mise:** update dependency prek to v0.6.1 ([#114](https://github.com/rolehippie/mdadm/issues/114)) ([330dac4](https://github.com/rolehippie/mdadm/commit/330dac461a4b7f3d9a522e641a1c4f2f3d56e04f))
+
 ## [5.0.0](https://github.com/rolehippie/mdadm/compare/v4.8.0...v5.0.0) (2026-11-09)
 
 ### Dependencies
